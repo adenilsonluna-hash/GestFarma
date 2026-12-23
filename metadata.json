@@ -1,0 +1,8 @@
+{
+  "name": "FarmaGrupo ERP — Gestão Farmacêutica Multiempresa",
+  "description": "Plataforma expansível de gestão farmacêutica multiempresa com controle consolidado e individualizado de faturamento, financeiro, RH, fornecedores, documentos regulatórios e permissões por unidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
